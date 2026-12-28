@@ -40,16 +40,6 @@
 
 
 -
-    name: 'Fabio Mariani'
-    email: 'firstname dot lastname at uni minus a dot de'
-    position: 'PostDoc'
-    pic: "fabio"
-    website: 'Personal Website'
-    websiteurl: 'tba'
-    affiliation: Chair of Computational Linguistics<br/> @ FAI, University of Augsburg'
-    instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
-
--
     name: 'Hanna Schmück'
     email: 'firstname dot lastname at uni minus a dot de'
     position: 'PostDoc'
@@ -68,6 +58,16 @@
     websiteurl: 'https://www.uni-augsburg.de/de/fakultaet/philhist/professuren/germanistik/deutsche-sprachwissenschaft/team/veronika-urban/'
     affiliation: 'German Linguistics <br/> @ PhilHist, University of Augsburg'
     instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/philhist/professuren/germanistik/deutsche-sprachwissenschaft/team/veronika-urban/'
+
+-
+    name: 'Yarik Menchaca Resendiz'
+    email: 'firstname dot lastname at uni minus a dot de'
+    position: 'PostDoc'
+    pic: "tba"
+    website: 'Personal Website'
+    websiteurl: 'https://scholar.google.com/citations?user=1Ry0CUkAAAAJ&hl=es'
+    affiliation: 'Chair of Computational Linguistics <br/> @ FAI, University of Augsburg'
+    instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
 
 
 -
@@ -121,17 +121,6 @@
     affiliation: Chair of Computational Linguistics<br/> @ FAI, University of Augsburg <br/> Bosch Center for Artificial Intelligence'
     instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
 
-
--
-    name: 'Wei Zhou'
-    email: 'tba'
-    position: 'Phd Student'
-    pic: "wei_zhou"
-    website: ''
-    websiteurl: ''
-    affiliation: 'Chair of Computational Linguistics<br/> @ FAI, University of Augsburg <br/> Bosch Center for Artificial Intelligence'
-    instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
-
 -
     name: 'Valentin Knappich'
     email: 'tba'
@@ -141,7 +130,6 @@
     websiteurl: ''
     affiliation: 'Chair of Computational Linguistics<br/> @ FAI, University of Augsburg <br/> Bosch Center for Artificial Intelligence'
     instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
-
 
 -
     name: 'Jenny Maria Felser'
@@ -153,7 +141,6 @@
     affiliation: 'Hochschule Mittweida <br/> Chair of Computational Linguistics<br/> @ FAI, University of Augsburg'
     instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
 
-
 -
     name: 'Zahra Kolagar'
     email: 'tba'
@@ -164,16 +151,6 @@
     affiliation: 'Inca, Berlin'
     instituteurl: 'https://www.get-inca.com/'
     
-    
--
-    name: 'Christian Jaumann'
-    email: 'tba'
-    position: 'Student Assistant'
-    pic: "jaumann"
-    website: ''
-    websiteurl: 'tba'
-    affiliation: 'Chair of Computational Linguistics<br/> @ FAI, University of Augsburg'
-    instituteurl: 'https://www.uni-augsburg.de/de/fakultaet/fai/informatik/prof/coling/'
 
 
 -
