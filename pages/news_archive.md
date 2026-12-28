@@ -11,6 +11,15 @@ permalink: /news-archive
             </div>
         </div>
         <ul>
+                <li>May 13-15, 2026 -- At LREC 2026, Christian*2, Tabea and Quentin present the <a href="https://lrec.elra.info/lrec2026-main-160">Augsburg Corpus of Reference and Information Structure</a> and Christian some of our work on <a href="https://lrec.elra.info/lrec2026-main-916">Low German morphology</a>. 
+        <li>May 11-12, 2026 -- We present two papers at LREC 2026 Pre-Conference Workshops: 
+            <a href="http://lrec-conf.org/proceedings/lrec2026/workshops/ldl/2026.ldl-1.0.pdf#chapter.4">Consolidating Syntactically Annotated Corpora with LLOD Technology</a> (LDL-2026), and 
+            <strong>VEIL: A Benchmark for Value-Preserving Entity Identification Limitation</strong> (CALD-pseudo 2026). 
+            Congrats to the authors!</li>
+        <li>April 9, 2026 -- Two papers accepted to top-tier conferences: (1) Valentin Knappich, Anna Hätty, Simon Razniewski, and Annemarie Friedrich. <strong>Is It Novel and Why? Fine-Grained Patent Novelty Prediction Based on Passage Retrieval</strong>. <i>Accepted to ACM SIGIR 2026.</i>
+(2) Wei Zhou, Bolei Ma, Annemarie Friedrich, and Mohsen Mesgar.<strong>Table Question Answering in the Era of Large Language Models: A Comprehensive Survey of Tasks, Methods, and Evaluation</strong>. <i>Accepted to ACL 2026 (main conference)</i>. Congrats, Valentin and Wei! Preprints coming up ...
+</li>
+        <li>February 25, 2026 -- Hanna, Veronika, and Anne are giving a talk on <i>Temporal dynamics and linguistic patterns in discourse modes: The case of narrative passages</i>at <a href="https://quantor-project.github.io/dgfs2026.html">DGfS 2026</a> in Trier. At the same time, Fabio is presenting <a href="https://zenodo.org/records/18702907">our work on a new dataset for Handwritten Text Recognition</a> at <a href="https://dhd2026.digitalhumanities.de/">DhD 2026</a>.</li>
                 <li>February 13, 2026 -- Our paper on <strong>Annotating Conversational Phases and Communication Techniques: A Corpus of German Teacher-Parent Counseling Conversations</strong> has been accepted to LREC 2026. Congrats, Tobias!</li>
         <li>December 18, 2025 -- Our paper on <strong>A Solver-in-the-Loop Framework for Improving LLMs on Answer Set Programming for Logic Puzzle Solving</strong> has been accepted to AAAI 2026 (Singapore). Congratulations, Timo!</li>
         <li>November 9, 2025 -- Christian Chiarcos' paper on <a href="https://aclanthology.org/2025.crac-1.3/">Revisiting the Givenness Hierarchy. A Corpus-Based Evaluation</a> has been accepted to Eighth Workshop on Computational Models of Reference, Anaphora and Coreference. Congrats, Christian!</li>
